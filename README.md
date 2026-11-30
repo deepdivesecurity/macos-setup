@@ -1,14 +1,38 @@
-# MacOS Setup
+<a id="readme-top"></a>
 
-## About the Project
+<!-- PROJECT LOGO -->
+<br />
+<div align="center">
+  <img src="./assets/images/logo.png" alt="MacOS Setup" width="160" height="160">
+
+  <h3 align="center">MacOS Setup</h3>
+
+  <p align="center">
+    Automated MacOS Setup & Configuration
+    <br />
+    <a href="https://github.com/deepdivesecurity/macos-setup/issues/new?labels=bug&template=01-bug-report.yml">Report Bug</a>
+    &middot;
+    <a href="https://github.com/deepdivesecurity/macos-setup/issues/new?labels=enhancement&template=02-feature-request.yml">Request Feature</a>
+  </p>
+</div>
+
+<!-- BADGES -->
+
+
+<!-- ABOUT THE PROJECT -->
+## About The Project
+
 This MacOS setup project is to provide a generalized, standard, repeatable way of setting up MacOS apps and packages.
 
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- GETTING STARTED -->
 ## Getting Started
 
 ### Prerequisites
 - A Mac device with MacOS
 
-### Installation/Usage
+### Installation
 1. Clone the repo
    ```sh
    git clone https://github.com/deepdivesecurity/macos-setup.git
@@ -27,17 +51,26 @@ This MacOS setup project is to provide a generalized, standard, repeatable way o
    ./setup.sh
    ```
 
-## Roadmap
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-- [ ] Add an open box Mac report that checks for issues like number of cycles, battery level, etc.
-- [ ] Finish testing suite
-- [ ] Improve script compatibility & provide defaults as CLI options if desired (script.sh asks if you want to enable everything or if you want to select options)
+## Usage
+- Use when setting up and configuring a new MacBook.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Roadmap
 
 See the [open issues](https://github.com/deepdivesecurity/macos-setup/issues) for a complete list of proposed features and known issues.
 
-## Additional Documentation/Resources
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+## Additional Documentation/References
 - [Homebrew](https://brew.sh/)
 - [Brave Policies](https://support.brave.app/hc/en-us/articles/360039248271-Group-Policy)
 
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
 ## License
 All Rights Reserved.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
