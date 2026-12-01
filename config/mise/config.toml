@@ -1,7 +1,7 @@
 [tools]
-node = "26"
-opencode = "2.4"
-pre-commit = "4.7"
-python = "3.15"
-terraform = "1.17"
-uv = "0.13"
+node = "latest"
+opencode = "latest"
+pre-commit = "latest"
+python = "latest"
+terraform = "latest"
+uv = "latest"
